@@ -1,4 +1,24 @@
-# 🧠 AI SaaS System Design Roadmap (Chat Agent at Scale)
+# PHASE 1 (finish core)
+  Improve RAG
+  Router system
+  Multi-agent execution
+  Evaluation layer
+  
+# PHASE 2 (production)
+  FastAPI
+  Async
+  Vector DB
+  Logging/retries
+  
+# PHASE 3 (ecosystem)
+  LangGraph
+  LlamaIndex
+  LangSmith
+  
+# PHASE 4 (deployment)
+  Docker
+  Cloud
+  CI/CD
 
 ## 🎯 Goal
 Build and scale an AI-powered customer service + booking agent that:
